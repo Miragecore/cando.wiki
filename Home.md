@@ -18,6 +18,7 @@ ros2 run camera_calibration cameracalibrator \
   --remap /right:=/right/image_rect
 ```
 ## 출력으로 생성된 yml 파일을 ini로 변환
+[패키지 링크](http://wiki.ros.org/camera_calibration_parsers)  
 left.yaml, right.yaml, ost.txt 파일 생성
 `ros2 run  camera_calibration_parsers convert  cal.yml cal.ini`
 카메라 인포를 넣어주자.

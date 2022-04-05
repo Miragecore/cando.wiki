@@ -1,0 +1,1 @@
+`ros2 launch pipeline_launch pipeline_launch.launch.py`
